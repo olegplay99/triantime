@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.triantime.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"CreateWorldScreenMixin",
+		"ClientLevelMixin",
+		"LevelMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

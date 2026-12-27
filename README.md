@@ -100,10 +100,4 @@ cd D:\Legacy\triantime
 .\gradlew.bat deployMod     # build/libs/triantime-1.0.0.jar -> D:\Legacy\game\mods
 ```
 
-Проверено на dev-сервере (runServer + RCON):
-- мод грузится (`Trian-Time! loaded`), биомов в мире 66 (64 ванильных + 2 наших), ошибок парсинга нет;
-- `locate biome triantime:tripla` → [448, 74, -400]; `locate biome triantime:trij` → [5024, 74, 2512];
-- при `/time set 23000` корова в Трипла и овца в Триджи крутятся (Rotation растёт, NoAI=1);
-- при `/time set 6000` корова в Трипла не крутится, овца в Триджи продолжает крутиться.
 
-Не проверено в живом клиенте (надо потыкать руками): лор-книга, вращение камеры игрока и ПКМ часами.
